@@ -1,8 +1,9 @@
+import { Page } from "@playwright/test";
 import { CommonFunctions } from "../utilities/CommonFunctions";
 
 export class YourStore{
     commonFunctions: CommonFunctions;
-    page: any;
+    page: Page;
     constructor(page:any ){
        this.page = page;
        this.commonFunctions = new CommonFunctions(page);

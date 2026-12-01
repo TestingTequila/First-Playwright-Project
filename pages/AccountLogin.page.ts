@@ -1,9 +1,10 @@
+import { Page } from "@playwright/test";
 import { TestData } from "../tests/Data/TestData";
 import { CommonFunctions } from "../utilities/CommonFunctions";
 
 export class AccountLogin
 {
-    page: any;
+    page: Page;
     commonFunctions: CommonFunctions;
 
     constructor(page: any)
